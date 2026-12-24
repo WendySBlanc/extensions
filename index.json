@@ -1355,6 +1355,27 @@
         ]
       },
       {
+        "name": "Comics Tracker",
+        "packageName": "eu.kanade.tachiyomi.extension.fr.comicstracker",
+        "resources": {
+          "apkUrl": "https://github.com/WendySBlanc/extensions/releases/download/d656824/tachiyomi-fr.comicstracker-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/WendySBlanc/extensions-source@main/src/fr/comicstracker/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/WendySBlanc/extensions/releases/download/d656824/tachiyomi-fr.comicstracker-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7468849851372889790",
+            "name": "Comics Tracker",
+            "language": "fr",
+            "homeUrl": "https://comics-tracker.net"
+          }
+        ]
+      },
+      {
         "name": "Dassou Scan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.dassouscan",
         "resources": {

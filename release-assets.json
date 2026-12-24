@@ -449,6 +449,16 @@
       "sha256": "e4dd15085972082a4a486a97837c84de0b214d30b49a27f1d68c679abe3f3a66"
     }
   },
+  "eu.kanade.tachiyomi.extension.fr.comicstracker": {
+    "apk": {
+      "name": "tachiyomi-fr.comicstracker-v1.6.1.apk",
+      "sha256": "01fa28537df610b1bb7b34b7daac1616a252d490ad9a939f43c152b9b18a159d"
+    },
+    "jar": {
+      "name": "tachiyomi-fr.comicstracker-v1.6.1.jar",
+      "sha256": "dafce71d68632c50491555a7a816fa179c498bac84c43dee44c68bc0f8b9fb39"
+    }
+  },
   "eu.kanade.tachiyomi.extension.fr.dassouscan": {
     "apk": {
       "name": "tachiyomi-fr.dassouscan-v1.6.1.apk",
