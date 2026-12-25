@@ -833,20 +833,20 @@
         "name": "Lagoon Scans",
         "packageName": "eu.kanade.tachiyomi.extension.en.lagoonscans",
         "resources": {
-          "apkUrl": "https://github.com/WendySBlanc/extensions/releases/download/b800dca/tachiyomi-en.lagoonscans-v1.6.1.apk",
+          "apkUrl": "https://github.com/WendySBlanc/extensions/releases/download/01925ff/tachiyomi-en.lagoonscans-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/WendySBlanc/extensions-source@main/src/en/lagoonscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/WendySBlanc/extensions/releases/download/4e9c2bd/tachiyomi-en.lagoonscans-v1.6.1.jar"
+          "jarUrl": "https://github.com/WendySBlanc/extensions/releases/download/01925ff/tachiyomi-en.lagoonscans-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "7925933833035450162",
             "name": "Lagoon Scans",
             "language": "en",
-            "homeUrl": "https://lagoonscans.com"
+            "homeUrl": "https://lagoonscans.net"
           }
         ]
       },
@@ -1148,20 +1148,20 @@
         "name": "AnimeSama",
         "packageName": "eu.kanade.tachiyomi.extension.fr.animesama",
         "resources": {
-          "apkUrl": "https://github.com/WendySBlanc/extensions/releases/download/4e9c2bd/tachiyomi-fr.animesama-v1.6.1.apk",
+          "apkUrl": "https://github.com/WendySBlanc/extensions/releases/download/01925ff/tachiyomi-fr.animesama-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/WendySBlanc/extensions-source@main/src/fr/animesama/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/WendySBlanc/extensions/releases/download/4e9c2bd/tachiyomi-fr.animesama-v1.6.1.jar"
+          "jarUrl": "https://github.com/WendySBlanc/extensions/releases/download/01925ff/tachiyomi-fr.animesama-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "5104384223103778991",
             "name": "AnimeSama",
             "language": "fr",
-            "homeUrl": "https://anime-sama.to"
+            "homeUrl": "https://anime-sama.tv"
           }
         ]
       },
@@ -1295,20 +1295,20 @@
         "name": "Blossom Scans",
         "packageName": "eu.kanade.tachiyomi.extension.fr.blossomscans",
         "resources": {
-          "apkUrl": "https://github.com/WendySBlanc/extensions/releases/download/b800dca/tachiyomi-fr.blossomscans-v1.6.2.apk",
+          "apkUrl": "https://github.com/WendySBlanc/extensions/releases/download/01925ff/tachiyomi-fr.blossomscans-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/WendySBlanc/extensions-source@main/src/fr/blossomscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/WendySBlanc/extensions/releases/download/4e9c2bd/tachiyomi-fr.blossomscans-v1.6.2.jar"
+          "jarUrl": "https://github.com/WendySBlanc/extensions/releases/download/01925ff/tachiyomi-fr.blossomscans-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "5819845963401393451",
             "name": "Blossom Scans",
             "language": "fr",
-            "homeUrl": "https://blossom-scans.com"
+            "homeUrl": "https://blossom-scans.fr"
           }
         ]
       },
@@ -1652,20 +1652,20 @@
         "name": "Lelscan",
         "packageName": "eu.kanade.tachiyomi.extension.fr.lelscan",
         "resources": {
-          "apkUrl": "https://github.com/WendySBlanc/extensions/releases/download/b800dca/tachiyomi-fr.lelscan-v1.6.0.apk",
+          "apkUrl": "https://github.com/WendySBlanc/extensions/releases/download/01925ff/tachiyomi-fr.lelscan-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/WendySBlanc/extensions-source@main/src/fr/lelscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/WendySBlanc/extensions/releases/download/4e9c2bd/tachiyomi-fr.lelscan-v1.6.0.jar"
+          "jarUrl": "https://github.com/WendySBlanc/extensions/releases/download/01925ff/tachiyomi-fr.lelscan-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "8620544519921042006",
             "name": "Lelscan",
             "language": "fr",
-            "homeUrl": "https://lelscans.net"
+            "homeUrl": "https://lelscan.net"
           }
         ]
       },
